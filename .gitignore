@@ -1,0 +1,5 @@
+/uploads/products/*
+!/uploads/products/.htaccess
+*.log
+.env
+/.addora-test/
